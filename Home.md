@@ -7,3 +7,5 @@ Run `dvc pull` to get data from drive.
 
 Set-up hugging face: https://huggingface.co/welcome (`pip install huggingface_hub`, `huggingface-cli login`)
 
+### Known issues
+1. Trainer uses WANDB: `pip uninstall wandb`, and `git clean -dfX`, to remove wandb and cached files, then run again
