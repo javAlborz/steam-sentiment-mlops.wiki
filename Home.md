@@ -7,5 +7,22 @@ Run `dvc pull` to get data from drive.
 
 Set-up hugging face: https://huggingface.co/welcome (`pip install huggingface_hub`, `huggingface-cli login`)
 
+### Code Checking
+```
+pip install flake8 isort mypy
+
+flake8 .      check for style guide
+isort .       check imports
+mypy file.py  check data types (Typing)
+```
+
+### Docker
+```
+docker build -f trainer.dockerfile . -t trainer:latest             build container
+docker run --name exp1 trainer:latest                              run container
+
+docker run --name exp1 -v %cd%/models:/models/ trainer:latest      mounting
+```
+
 ### Known issues
 1. Trainer uses WANDB: `pip uninstall wandb`, and `git clean -dfX`, to remove wandb and cached files, then run again
