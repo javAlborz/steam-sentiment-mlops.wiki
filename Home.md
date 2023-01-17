@@ -23,6 +23,10 @@ isort .       check imports
 mypy file.py  check data types (Typing)
 
 pytest tests/
+
+coverage run -m pytest tests/
+coverage report
+coverage report -m
 ```
 
 ### Docker
