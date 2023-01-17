@@ -7,6 +7,13 @@ Run `dvc pull` to get data from drive.
 
 Set-up hugging face: https://huggingface.co/welcome (`pip install huggingface_hub`, `huggingface-cli login`)
 
+### Running files
+```
+python .\src\models\predict_model.py --text "hello game very nice"
+
+python .\src\models\train_mode.py
+```
+
 ### Code Checking
 ```
 pip install flake8 isort mypy
