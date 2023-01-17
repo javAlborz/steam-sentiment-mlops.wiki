@@ -16,11 +16,13 @@ python .\src\models\train_mode.py
 
 ### Code Checking
 ```
-pip install flake8 isort mypy
+pip install flake8 isort mypy pytest
 
 flake8 .      check for style guide
 isort .       check imports
 mypy file.py  check data types (Typing)
+
+pytest tests/
 ```
 
 ### Docker
