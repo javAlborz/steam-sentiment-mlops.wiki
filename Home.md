@@ -7,11 +7,11 @@ Run `dvc pull` to get data from drive.
 
 Set-up hugging face: https://huggingface.co/welcome (`pip install huggingface_hub`, `huggingface-cli login`)
 
-### Running files
+### Running files (locally)
 ```
 python .\src\models\predict_model.py --text "hello game very nice"
 
-python .\src\models\train_model.py
+python src/models/train_model.py params.sample_size=100 params.batch_size=4
 ```
 
 ### Code Checking
