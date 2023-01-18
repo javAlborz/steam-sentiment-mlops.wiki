@@ -8,11 +8,9 @@ Run `dvc pull` to get data from drive.
 Set-up hugging face: https://huggingface.co/welcome (`pip install huggingface_hub`, `huggingface-cli login`)
 
 ### Running files (locally)
-```
-python .\src\models\predict_model.py --text "hello game very nice"
+Predicting using the locally saved model: `python .\src\models\predict_model.py --text "hello game very nice"`
 
-python src/models/train_model.py params.sample_size=100 params.batch_size=4
-```
+Training a new model: `python src/models/train_model.py params.sample_size=100 params.batch_size=4`. This is model saved to `\outputs\2023-01-18\17-30-50\models2` for example, possibly due to Hydra saving it under an output folder.
 
 ### Code Checking
 ```
