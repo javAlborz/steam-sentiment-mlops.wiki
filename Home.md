@@ -1,5 +1,5 @@
 ### Setup
-Run `pip install -e .` in root to setup __init__ files (or `conda develop .`), should only be required once per environment.
+Run `pip install -e .` in root to setup __init__ files, should only be required once per environment.
 
 Run `pip install -r requirements.txt` to install all requirements, .
 
