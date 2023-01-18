@@ -11,7 +11,7 @@ Set-up hugging face: https://huggingface.co/welcome (`pip install huggingface_hu
 ```
 python .\src\models\predict_model.py --text "hello game very nice"
 
-python .\src\models\train_mode.py
+python .\src\models\train_model.py
 ```
 
 ### Code Checking
